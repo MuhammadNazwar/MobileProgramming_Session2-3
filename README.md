@@ -57,12 +57,10 @@ Aplikasi ini dikembangkan untuk menampilkan website kampus atau website berita t
 
 ## 7. Dokumentasi dan Demo
 **Tampilan MIT App Inventor**
-
-<img width="310" height="605" alt="MIT App Inventor" src="https://github.com/user-attachments/assets/495a1367-f071-49eb-9173-f72603107649" />
+<img width="351" height="682" alt="image" src="https://github.com/user-attachments/assets/889a1d10-0a72-48ef-9f64-5c820ead9313" />
 
 **Tampilan Aplikasi Mobile**
-
-<img width="331" height="609" alt="Mobile Application" src="https://github.com/user-attachments/assets/0073bb31-1909-44ec-afb7-6151c29967b9" />
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/043ed2aa-e734-4026-813f-10fa547d75cc" />
 
 ---
 
