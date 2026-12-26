@@ -60,7 +60,7 @@ Aplikasi ini dikembangkan untuk menampilkan website kampus atau website berita t
 <img width="351" height="682" alt="image" src="https://github.com/user-attachments/assets/889a1d10-0a72-48ef-9f64-5c820ead9313" />
 
 ### B. Tampilan Aplikasi Mobile
-<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/043ed2aa-e734-4026-813f-10fa547d75cc" />
+<img width="369" height="800" alt="image" src="https://github.com/user-attachments/assets/043ed2aa-e734-4026-813f-10fa547d75cc" />
 
 ---
 
